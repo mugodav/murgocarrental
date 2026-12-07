@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/murgocarrental/static/css/main.9f757491.css",
-    "main.js": "/murgocarrental/static/js/main.d48b1b78.js",
+    "main.js": "/murgocarrental/static/js/main.5a14f539.js",
     "static/media/heroes-bg.png": "/murgocarrental/static/media/heroes-bg.71ab9a13d73de3860763.png",
     "static/media/toyota-box.png": "/murgocarrental/static/media/toyota-box.8968332b7901c6bb183c.png",
     "static/media/passat-box.png": "/murgocarrental/static/media/passat-box.c78021e11cf230128bcc.png",
@@ -38,10 +38,10 @@
     "static/media/appstore.svg": "/murgocarrental/static/media/appstore.35481c6295b0744dfcc00d35874fbdd8.svg",
     "index.html": "/murgocarrental/index.html",
     "main.9f757491.css.map": "/murgocarrental/static/css/main.9f757491.css.map",
-    "main.d48b1b78.js.map": "/murgocarrental/static/js/main.d48b1b78.js.map"
+    "main.5a14f539.js.map": "/murgocarrental/static/js/main.5a14f539.js.map"
   },
   "entrypoints": [
     "static/css/main.9f757491.css",
-    "static/js/main.d48b1b78.js"
+    "static/js/main.5a14f539.js"
   ]
 }
